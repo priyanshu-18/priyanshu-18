@@ -1,79 +1,171 @@
+
+<!-- ========================================= -->
+<!-- PRIYANSHU PANDEY - GITHUB PROFILE README -->
+<!-- Retro Developer Edition -->
+<!-- ========================================= -->
+
 <div align="center">
 
-<img src="https://user-images.githubusercontent.com/74038190/225813708-98b745f2-7d22-48cf-9150-083f1b00d6c9.gif" height="300"/>
+<img src="./assets/retro-banner.svg" width="100%" alt="Priyanshu Pandey - Full Stack Developer"/>
 
 <br/>
 
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=32&duration=3000&pause=800&color=00F7FF&center=true&vCenter=true&width=650&lines=Hi+there%2C+I'm+Priyanshu+Pandey+%F0%9F%91%8B;3rd+Year+B.Tech+Student+%F0%9F%8E%93;Aspiring+Software+Engineer+%F0%9F%9A%80;Full-Stack+%7C+JS+%7C+React+%7C+Python" alt="Typing SVG" />
-</a>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=E99A53&center=true&vCenter=true&width=650&lines=Full+Stack+Developer;Building+things+for+the+web;Learning+%7C+Building+%7C+Improving;Turning+ideas+into+reality" alt="Typing SVG"/>
 
 <br/>
 
-![Profile Views](https://komarev.com/ghpvc/?username=priyanshu-18&color=00F7FF&style=for-the-badge&label=PROFILE+VIEWS)
-![GitHub followers](https://img.shields.io/github/followers/priyanshu-18?style=for-the-badge&color=00F7FF&labelColor=black)
+[![GitHub](https://img.shields.io/badge/GitHub-priyanshu--18-211D19?style=for-the-badge&logo=github&logoColor=F5DDB6)](https://github.com/priyanshu-18)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-E99A53?style=for-the-badge&logo=googlechrome&logoColor=211D19)](https://priyanshu.dev)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-557A95?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/YOUR-LINKEDIN-USERNAME/)
 
 </div>
 
-<br/>
+---
 
-## 🧑‍💻 About Me
+## `01.` ABOUT ME
 
-<img align="right" width="380" src="https://user-images.githubusercontent.com/74038190/212284158-e840e285-664b-44d7-b79b-e264b5e54825.gif">
+```javascript
+const priyanshu = {
+    name: "Priyanshu Pandey",
+    username: "priyanshu-18",
+    role: "Full Stack Developer",
+    education: "B.Tech Computer Science",
+    interests: [
+        "Web Development",
+        "Open Source",
+        "Software Engineering",
+        "Building Creative Projects"
+    ],
+    currentlyLearning: [
+        "React",
+        "Node.js",
+        "TypeScript",
+        "Data Structures & Algorithms"
+    ],
+    motto: "Build. Break. Learn. Repeat."
+};
+```
 
-- 🔭 3rd-year **B.Tech** student on a mission to become a **world-class Software Engineer**
-- 💻 Currently deep-diving into **JavaScript**, moving into **backend development**, and shipping **full-stack projects**
-- 🛠️ Skilled in **HTML, CSS**, and building creative, real-world web experiences
-- 🌱 Believer in **continuous learning** — solving problems with code and adding creativity to everything I build
-- ⚡ Fun fact: I like turning half-finished ideas into shipped projects
-- 📫 Reach me at **priyanshupandey.0018@gmail.com**
-
-<br clear="right"/>
+- Currently exploring full-stack web development.
+- Interested in building useful products and developer tools.
+- Practicing Data Structures and Algorithms.
+- Exploring open-source contributions.
 
 ---
 
-## 🛠️ Tech Stack
+## `02.` TECH STACK
+
+### Languages
 
 <div align="center">
 
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+
+</div>
+
+### Frontend Development
+
+<div align="center">
+
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Tailwind](https://img.shields.io/badge/Tailwind-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
+![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
+
+</div>
+
+### Backend & Database
+
+<div align="center">
+
+![NodeJS](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Express](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+
+</div>
+
+### Tools & Platforms
+
+<div align="center">
+
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)
 
 </div>
 
 ---
 
-## 🌐 Connect With Me
+## `03.` FEATURED PROJECTS
 
 <div align="center">
 
-<a href="https://www.instagram.com/priyanshu18.exe/" target="_blank">
-  <img src="https://img.shields.io/static/v1?message=Instagram&logo=instagram&label=&color=E4405F&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="instagram logo" />
-</a>
-<a href="https://www.youtube.com/@Impro_Priyanshu" target="_blank">
-  <img src="https://img.shields.io/static/v1?message=Youtube&logo=youtube&label=&color=FF0000&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="youtube logo" />
-</a>
-<a href="mailto:priyanshupandey.0018@gmail.com" target="_blank">
-  <img src="https://img.shields.io/static/v1?message=Gmail&logo=gmail&label=&color=D14836&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="gmail logo" />
-</a>
-<a href="https://www.linkedin.com/in/priyanshu-pandey-192006304" target="_blank">
-  <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="linkedin logo" />
-</a>
+| Project | Description | Status |
+|:---|:---|:---|
+| **PPPath** | A VS Code extension idea for synchronizing terminal working directories. | 💡 Concept |
+| **Developer Dashboard** | A unified dashboard concept for coding profiles and developer activity. | 💡 Concept |
+| **Search Browser** | Exploring macOS browser development and open-source contributions. | 🔍 Exploring |
+
+</div>
+
+> More projects coming soon. Check my repositories for the latest work.
+
+[![Repositories](https://img.shields.io/badge/Explore_All_Repositories-E99A53?style=for-the-badge&logo=github&logoColor=211D19)](https://github.com/priyanshu-18?tab=repositories)
+
+---
+
+## `04.` GITHUB STATISTICS
+
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=priyanshu-18&show_icons=true&hide_border=true&bg_color=211D19&title_color=E99A53&icon_color=E99A53&text_color=F5DDB6&rank_icon=github" alt="GitHub Stats"/>
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=priyanshu-18&layout=compact&hide_border=true&bg_color=211D19&title_color=E99A53&text_color=F5DDB6" alt="Top Languages"/>
+
+<br/><br/>
+
+<img width="70%" src="https://streak-stats.demolab.com?user=priyanshu-18&theme=dark&hide_border=true&background=211D19&ring=E99A53&fire=E99A53&currStreakLabel=F5DDB6" alt="GitHub Streak"/>
 
 </div>
 
 ---
 
+## `05.` CONTRIBUTION GRAPH
+
 <div align="center">
-  <img src="https://media3.giphy.com/media/v1.Y2lkPTc5MGI3NjExcG51Z3lvYW45bGdwOXkxd3hham1xY2c4djVma21wMDAzYWh4azY3dyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/qTqfKkSx3TH4y7kqVI/giphy.gif" height="350"/>
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=priyanshu-18&bg_color=211D19&color=F5DDB6&line=E99A53&point=F5DDB6&area=true&hide_border=true" width="100%" alt="Contribution Graph"/>
+
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=00F7FF&height=150&section=footer"/>
+---
+
+## `06.` CONNECT WITH ME
+
+<div align="center">
+
+Let's connect, collaborate and build something interesting!
+
+[![GitHub](https://img.shields.io/badge/GitHub-211D19?style=for-the-badge&logo=github&logoColor=F5DDB6)](https://github.com/priyanshu-18)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/YOUR-LINKEDIN-USERNAME/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-E99A53?style=for-the-badge&logo=googlechrome&logoColor=211D19)](https://priyanshu.dev)
+
+<br/>
+
+<img src="https://komarev.com/ghpvc/?username=priyanshu-18&label=PROFILE+VIEWS&color=E99A53&style=flat-square" alt="Profile Views"/>
+
+<br/><br/>
+
+**"Great things are built one commit at a time."**
+
+<sub>Designed with ☕ and curiosity by Priyanshu Pandey.</sub>
+
+</div>
