@@ -2,7 +2,7 @@
 
 <h1>Hi, I'm Priyanshu Pandey 👋</h1>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Full+Stack+Developer;Build.+Break.+Learn.+Repeat.;Web+Dev+%7C+Open+Source+%7C+DSA" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=500&lines=Full+Stack+Developer;Build.+Break.+Learn.+Repeat." alt="Typing SVG" />
 
 </div>
 
@@ -35,12 +35,12 @@
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=priyanshu-18&show_icons=true&theme=tokyonight&hide_border=true" />
-  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=priyanshu-18&layout=compact&theme=tokyonight&hide_border=true" />
+  <img height="180" src="https://github-readme-stats-sigma-five.vercel.app/api?username=priyanshu-18&show_icons=true&theme=tokyonight&hide_border=true" />
+  <img height="180" src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=priyanshu-18&layout=compact&theme=tokyonight&hide_border=true" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=priyanshu-18&theme=tokyonight&hide_border=true" />
+  <img src="https://streak-stats.demolab.com?user=priyanshu-18&theme=tokyonight&hide_border=true" />
 </p>
 
 ---
